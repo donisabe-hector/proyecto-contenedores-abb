@@ -38,25 +38,25 @@ Ejecución en Linux o Mac:
 ## Evidencias de ejecución
 
 1. Compilación y ejecución inicial
-![Compilación](evidencias/01_compilacion.png)
+![Compilación](01_compilacion.png)
 
 2. Registro de contenedores y ID único (RF01, RF02)
-![Registro](evidencias/02_registro_rf01_rf02.png)
+![Registro](02_registro_rf01_rf02.png)
 
 3. Búsqueda y actualización de estado (RF03, RF04)
-![Búsqueda y Actualización](evidencias/03_busqueda_actualizacion_rf03_rf04.png)
+![Búsqueda y Actualización](03_busqueda_actualizacion_rf03_rf04.png)
 
 4. Recorridos Preorden e Inorden (RF05)
-![Recorridos](evidencias/04_recorridos_rf05.png)
+![Recorridos](04_recorridos_rf05.png)
 
 5. Conteo y peso total acumulado (RF06, RF07)
-![Totales](evidencias/05_totales_rf06_rf07.png)
+![Totales](05_totales_rf06_rf07.png)
 
 6. Eliminación en los 3 casos del ABB (RF08)
-![Eliminación](evidencias/06_eliminacion_3casos_rf08.png)
+![Eliminación](06_eliminacion_3casos_rf08.png)
 
 7. Consulta por intervalo y anterior/posterior (RF09, RF10)
-![Consultas Especiales](evidencias/07_intervalo_anterior_posterior_rf09_rf10.png)
+![Consultas Especiales](07_intervalo_anterior_posterior_rf09_rf10.png)
 
 8. Prueba de entradas inválidas y salida del programa
-![Validaciones y Salida](evidencias/08_validaciones_y_salida.png)
+![Validaciones y Salida](08_validaciones_y_salida.png)
